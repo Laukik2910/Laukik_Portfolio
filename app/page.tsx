@@ -138,7 +138,7 @@
         <div className="mx-auto max-w-2xl text-center">
           <h2 className="font-display text-3xl">Resume</h2>
           <p className="mt-3 text-[var(--text-secondary)]">
-            Full resume, always kept up to date from the admin dashboard.
+            Check out my Resume !
           </p>
           {profile?.resume_url ? (
             <div className="mt-6 overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--surface)]">
@@ -166,7 +166,7 @@
         <section id="projects" className="border-t border-[var(--border)] px-6 py-20">
           <div className="mx-auto max-w-5xl">
             <div className="text-center">
-              <h2 className="font-display text-3xl">Projects</h2>
+              <h2 className="font-display text-3xl">Projects & Case Studies</h2>
               <p className="mt-3 text-[var(--text-secondary)]">
                 Swipe, drag, or wait — it moves on its own too.
               </p>
@@ -201,7 +201,7 @@
           <div className="mx-auto max-w-5xl">
             <div className="text-center">
               <h2 className="font-display text-3xl">Certifications</h2>
-              <p className="mt-3 text-[var(--text-secondary)]">Formal training behind the work above.</p>
+              <p className="mt-3 text-[var(--text-secondary)]"></p>
             </div>
 
             <div className="mt-12">
