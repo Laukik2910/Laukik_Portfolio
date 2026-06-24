@@ -82,15 +82,15 @@ import AdminNav from "@/components/AdminNav";
             <div>
               {profile?.open_to_work ? (
                 <span className="mb-4 inline-block rounded-full border border-[var(--border-strong)] px-3 py-1 text-xs text-[var(--accent-strong)]">
-                  Open to PM / BA internships
+                  Open to Intern
                 </span>
               ) : null}
               <h1 className="font-display text-5xl leading-[1.1] tracking-tight sm:text-6xl">
                 {profile?.name || "Your name"}
               </h1>
               <p className="mt-3 text-xl text-[var(--text-secondary)]">{profile?.tagline}</p>
-              <p className="mt-5 max-w-xl mx-auto text-center whitespace-pre-line text-[15px] leading-relaxed text-[var(--text-secondary)]">
-                {profile?.bio}
+              <p className="mt-5 max-w-4xl text-[15px] leading-relaxed text-[var(--text-secondary)]">
+  {profile?.bio}
               </p>
 
               <div className="mt-8 flex flex-wrap justify-center gap-3">
