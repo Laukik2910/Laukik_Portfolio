@@ -1,12 +1,13 @@
   import getDb from "@/lib/db";
 
   export const dynamic = "force-dynamic";
-
+  import SiteNav from "@/components/SiteNav";
   import ContactForm from "@/components/ContactForm";
   import Slider from "@/components/Slider";
   import ProjectSlide from "@/components/ProjectSlide";
   import CertSlide from "@/components/CertSlide";
   import FloatingElements from "@/components/FloatingElements";
+import AdminNav from "@/components/AdminNav";
 
   interface Profile {
     name: string;
@@ -60,21 +61,7 @@
     return (
       <main className="flex-1">
         {/* NAV */}
-        <header className="fixed top-0 z-50 w-full border-b border-[var(--border)] bg-[var(--bg)]/80 backdrop-blur-md">
-          <nav className="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
-            <a href="#top" className="font-display text-lg tracking-tight">
-              {profile?.name || "Portfolio"}
-            </a>
-            <div className="flex items-center gap-6 text-sm text-[var(--text-secondary)]">
-              <a href="#resume" className="transition hover:text-[var(--text-primary)]">Resume</a>
-              <a href="#projects" className="transition hover:text-[var(--text-primary)]">Projects</a>
-              <a href="#certifications" className="transition hover:text-[var(--text-primary)]">Certifications</a>
-              <a href="#contact" className="rounded-md border border-[var(--border-strong)] px-3 py-1.5 text-[var(--text-primary)] transition hover:border-[var(--accent)] hover:text-[var(--accent-strong)]">
-                Contact
-              </a>
-            </div>
-          </nav>
-        </header>
+      <SiteNav name={profile?.name} />
 
         {/* HERO */}
         <section id="top" className="relative overflow-hidden px-6 pt-32 pb-24">
@@ -102,11 +89,11 @@
                 {profile?.name || "Your name"}
               </h1>
               <p className="mt-3 text-xl text-[var(--text-secondary)]">{profile?.tagline}</p>
-              <p className="mt-5 max-w-xl whitespace-pre-line text-[15px] leading-relaxed text-[var(--text-secondary)]">
+              <p className="mt-5 max-w-xl mx-auto text-center whitespace-pre-line text-[15px] leading-relaxed text-[var(--text-secondary)]">
                 {profile?.bio}
               </p>
 
-              <div className="mt-8 flex flex-wrap gap-3">
+              <div className="mt-8 flex flex-wrap justify-center gap-3">
                 <a href="#projects" className="rounded-md bg-[var(--accent)] px-5 py-2.5 text-sm font-medium text-[#0a0a0c] transition hover:bg-[var(--accent-strong)]">
                   View projects
                 </a>
